@@ -1,0 +1,8 @@
+a) Stwórz prosty kalkulator z możliwością dodawania, odejmowania, mnożenia i dzielenia. W wypadku dzielnika z dzielną 0 posłuż się obsługą wyjątków aby  powiadomić o błędzie.
+b) Utwórz program który będzie liczbę podaną w światowym systemie czasowym zamieniał na amerykański (24->12pm) liczby zbyt duże należy obsłużyć obsługą wyjątków.
+c) Za pomocą interfejsu porównaj krajobrazy górski i morski (wysokość geogr.,roślinność, dostęp do wody, fauna). 
+d) Za pomocą duck_typing porównaj sosnę i dąb (wysokość, gałęzie, liście, wygląd w zimie).
+e) Za pomocą interfejsu porównaj dziecko i rodzica (wiek, dieta, zajęcia, czas wolny).
+f) Za pomocą duck_typing porównaj rodzaje zegarów [mechaniczny, elektroniczny, słoneczny](sposób pokazywania czasu, mechanizm, dokładność).
+g) Stwórz klasę Dokumenty z chronionym atrybutem data. Stwórz klasę Folder która dziedziczy po Dokumenty. W Folder stwórz metodę. aktualnosc() która zwraca True, jeśli data jest mniejsza od data_zamkniecia folderu.
+h) Utwórz klasę Uczen zawierającą imie, nazwisko, wiek, oraz chroniony adres. Stwórz klasę Dziennik (dziedzicząca po Uczen) z metodą dane() w której wszystkie dane będą wypisywane po numerze(ID) danego ucznia.							
